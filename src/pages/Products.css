@@ -1,0 +1,147 @@
+.mb-50 {
+  margin-bottom: 50px;
+}
+
+.product-showcase {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 60px;
+  align-items: center;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.product-image-container {
+  text-align: center;
+  background-color: var(--white);
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.main-product-img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.main-product-img:hover {
+  transform: scale(1.05);
+}
+
+.product-details {
+  padding: 40px;
+}
+
+.product-title {
+  font-size: 2rem;
+  color: var(--text-dark);
+  margin-bottom: 10px;
+  line-height: 1.3;
+}
+
+.product-badge {
+  display: inline-block;
+  background-color: var(--secondary-green);
+  color: var(--white);
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.product-desc {
+  color: var(--text-light);
+  margin-bottom: 25px;
+  font-size: 1.05rem;
+}
+
+.product-features {
+  margin-bottom: 30px;
+  padding-bottom: 25px;
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+.product-features ul {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.product-features li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text-dark);
+  font-weight: 500;
+}
+
+.feature-icon {
+  color: var(--primary-green);
+}
+
+.sizes-selection {
+  margin-bottom: 30px;
+}
+
+.sizes-selection h3 {
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+}
+
+.size-options {
+  display: flex;
+  gap: 15px;
+}
+
+.size-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  border: 2px solid rgba(74, 107, 42, 0.2);
+  border-radius: 30px;
+  background: transparent;
+  color: var(--text-dark);
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.size-btn:hover {
+  border-color: var(--primary-green);
+}
+
+.size-btn.active {
+  background-color: var(--primary-green);
+  border-color: var(--primary-green);
+  color: var(--white);
+}
+
+.product-actions {
+  margin-bottom: 20px;
+}
+
+.bulk-order-notice {
+  font-size: 0.9rem;
+  color: var(--text-light);
+}
+
+.bulk-order-notice a {
+  color: var(--primary-green);
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+@media (max-width: 992px) {
+  .product-showcase {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  
+  .product-features ul {
+    grid-template-columns: 1fr;
+  }
+}

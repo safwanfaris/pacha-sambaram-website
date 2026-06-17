@@ -1,0 +1,167 @@
+.home-page {
+  background-color: var(--cream-bg);
+}
+
+.scrollytelling-wrapper {
+  position: relative;
+  /* 4 sections * 100vh + extra space for smooth transitions */
+  min-height: 400vh; 
+}
+
+.canvas-container {
+  position: sticky;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  z-index: 0;
+  overflow: hidden;
+  background-color: var(--cream-bg);
+}
+
+.canvas-container canvas {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.scroll-text-section {
+  position: relative;
+  height: 100vh;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 5%;
+}
+
+.scroll-text-section.right-aligned {
+  justify-content: flex-end;
+}
+
+.scroll-text-section.left-aligned {
+  justify-content: flex-start;
+}
+
+.scroll-text-section.center-aligned {
+  justify-content: center;
+  text-align: center;
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  padding: 40px;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.1);
+  max-width: 500px;
+}
+
+.hero-title {
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: var(--primary-green);
+  line-height: 1.2;
+  margin-bottom: 1rem;
+}
+
+.hero-subtitle {
+  font-size: 1.2rem;
+  color: var(--text-dark);
+}
+
+.text-white {
+  color: var(--primary-green) !important; /* Keep it green for contrast, even if class says white */
+}
+
+/* Sections */
+.features-grid {
+  margin-top: 40px;
+}
+
+.feature-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.feature-icon {
+  background-color: rgba(73, 105, 45, 0.1);
+  color: var(--primary-green);
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.feature-card h3 {
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+}
+
+/* Sizes */
+.sizes-showcase {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-top: 40px;
+}
+
+.size-card {
+  background: var(--white);
+  padding: 40px 30px;
+  border-radius: 16px;
+  min-width: 200px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  transition: transform 0.3s;
+}
+
+.size-card.highlight {
+  background: var(--primary-green);
+  color: var(--white);
+  transform: scale(1.05);
+}
+
+.size-card.highlight h2,
+.size-card.highlight p {
+  color: var(--white);
+}
+
+.size-card:hover {
+  transform: translateY(-5px);
+}
+
+.size-card.highlight:hover {
+  transform: scale(1.05) translateY(-5px);
+}
+
+.glass-card {
+  background: rgba(73, 105, 45, 0.8);
+  backdrop-filter: blur(10px);
+  color: white;
+}
+
+.glass-card .section-title,
+.glass-card .section-subtitle {
+  color: white !important;
+}
+
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 2.5rem;
+  }
+  .scroll-text-section {
+    align-items: flex-end;
+    padding-bottom: 20vh;
+  }
+  .glass-panel {
+    padding: 20px;
+  }
+}

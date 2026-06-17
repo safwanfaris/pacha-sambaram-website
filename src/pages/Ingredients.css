@@ -1,0 +1,108 @@
+.ingredients-grid {
+  gap: 30px;
+}
+
+.ingredient-card {
+  text-align: center;
+  padding: 40px 30px;
+  border-top: 4px solid transparent;
+}
+
+.ingredient-card:hover {
+  border-top-color: var(--primary-green);
+}
+
+.ingredient-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: rgba(74, 107, 42, 0.1);
+  color: var(--primary-green);
+  margin-bottom: 20px;
+  transition: all 0.3s ease;
+}
+
+.ingredient-card:hover .ingredient-icon {
+  background-color: var(--primary-green);
+  color: var(--white);
+  transform: scale(1.1);
+}
+
+.ingredient-card h3 {
+  margin-bottom: 15px;
+  font-size: 1.3rem;
+  color: var(--text-dark);
+}
+
+.ingredient-card p {
+  color: var(--text-light);
+  font-size: 0.95rem;
+}
+
+.mt-60 {
+  margin-top: 60px;
+}
+
+.benefits-section {
+  background: linear-gradient(135deg, rgba(74, 107, 42, 0.05), rgba(247, 243, 233, 0.5));
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 50px;
+}
+
+.benefits-header {
+  margin-bottom: 30px;
+}
+
+.benefits-icon {
+  color: var(--primary-green);
+  margin-bottom: 15px;
+}
+
+.benefits-header h2 {
+  color: var(--text-dark);
+}
+
+.benefits-list {
+  list-style: none;
+}
+
+.benefits-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+.benefits-list li:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.list-icon {
+  color: var(--secondary-green);
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.benefits-list span {
+  color: var(--text-light);
+  font-size: 1.05rem;
+}
+
+.benefits-list strong {
+  color: var(--text-dark);
+}
+
+.medical-disclaimer {
+  margin-top: 30px;
+  font-size: 0.85rem;
+  color: var(--text-light);
+}
