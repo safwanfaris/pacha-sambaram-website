@@ -29,8 +29,10 @@ const Navbar = () => {
     { name: 'Contact', path: '/contact' },
   ];
 
+  const isHome = location.pathname === '/';
+
   return (
-    <nav className={`navbar ${scrolled ? 'scrolled' : ''}`}>
+    <nav className={`navbar ${scrolled ? 'scrolled' : ''} ${isHome && !scrolled ? 'transparent' : ''}`}>
       <div className="container nav-container">
         <Link to="/" className="nav-logo" onClick={closeMenu}>
           <img src={logo} alt="Pacha Sambaram Logo" />

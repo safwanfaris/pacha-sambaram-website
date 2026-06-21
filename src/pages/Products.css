@@ -94,6 +94,7 @@
 
 .size-options {
   display: flex;
+  flex-wrap: wrap;
   gap: 15px;
 }
 

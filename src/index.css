@@ -68,6 +68,10 @@ button {
   margin-right: auto;
 }
 
+.pt-120 {
+  padding-top: 120px;
+}
+
 /* Animations */
 @keyframes fadeIn {
   from { opacity: 0; transform: translateY(20px); }
@@ -152,4 +156,15 @@ button {
 @media (max-width: 768px) {
   .section { padding: 50px 0; }
   .section-title { font-size: 2rem; }
+  .pt-120 { padding-top: 100px; }
+  
+  .container {
+    padding: 0 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .section-title { font-size: 1.75rem; }
+  .hero-title { font-size: 2rem; }
+  .btn { padding: 10px 20px; }
 }

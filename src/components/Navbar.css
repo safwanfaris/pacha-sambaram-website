@@ -3,16 +3,21 @@
   top: 0;
   left: 0;
   width: 100%;
-  background-color: var(--cream-bg);
+  background-color: transparent;
   z-index: 1000;
   transition: all 0.3s ease;
   padding: 20px 0;
 }
 
 .navbar.scrolled {
-  background-color: var(--white);
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  background-color: transparent;
+  box-shadow: none;
   padding: 15px 0;
+}
+
+.navbar.transparent {
+  background-color: transparent;
+  box-shadow: none;
 }
 
 .nav-container {

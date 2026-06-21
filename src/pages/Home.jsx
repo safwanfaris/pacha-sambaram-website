@@ -7,10 +7,10 @@ import './Home.css';
 
 gsap.registerPlugin(ScrollTrigger);
 
-// Dynamically load all 250 image frames from anima1.2
-const modules = import.meta.glob('../assets/anima1.2/*.jpg', { eager: true });
+// Dynamically load all image frames
+const modules = import.meta.glob('../assets/anima/ezgif-74ccca166fa7228c-png-split/*.png', { eager: true });
 const frameUrls = Object.keys(modules)
-  .sort() // Ensure alphabetical order so frames are 001 to 250
+  .sort() // Ensure alphabetical order
   .map((key) => modules[key].default);
 
 const Home = () => {
